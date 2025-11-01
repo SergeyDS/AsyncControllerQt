@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ding.wav</file>
+        <file>elevator_move.wav</file>
+    </qresource>
+</RCC>
